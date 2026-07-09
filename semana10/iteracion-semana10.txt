@@ -1,0 +1,15 @@
+Tareas del backlog que haría primero:
+1. Como vecino quiero recibir notificaciones cuando se programe una reunión comunitaria.
+   Razón: Es importante porque fomenta la participación ciudadana y asegura que la comunidad esté informada.
+
+2. Como voluntario quiero subir fotos de actividades realizadas.
+   Razón: Es relevante porque permite dejar evidencia del trabajo y aumenta la transparencia del proceso.
+
+¿Por qué son las más importantes?
+- La primera fortalece la comunicación y la cohesión comunitaria.
+- La segunda aporta trazabilidad y confianza en las acciones realizadas.
+
+Definición de "terminado":
+- Funciona correctamente en la plataforma.
+- Fue probada por al menos un miembro del equipo.
+- Quedó documentada en el repositorio o archivo de seguimiento.

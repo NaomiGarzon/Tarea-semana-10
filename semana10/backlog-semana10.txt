@@ -1,0 +1,8 @@
+Como vecino quiero recibir notificaciones cuando se programe 
+una reunión comunitaria, para poder participar en las decisiones.
+
+Como voluntario quiero subir fotos de actividades realizadas, 
+para dejar evidencia del trabajo en la plataforma.
+
+Como administrador quiero generar un informe mensual de incidencias 
+registradas, para evaluar la efectividad de la solución.
